@@ -22,11 +22,7 @@
 <img src="assets/stack.svg" width="100%" alt="Stack: JavaScript, TypeScript, Python, React, Next.js, Node.js, PostgreSQL y más">
 
 <a href="https://sarlight.vercel.app"><img src="assets/project-sarlight.svg" width="49%" alt="SarLight"></a>
-<a href="https://toctoc85.vercel.app"><img src="assets/project-toctoc.svg" width="49%" alt="TocToc"></a>
-<a href="https://github.com/tuerre/incidents-app"><img src="assets/project-amanera.svg" width="49%" alt="Amanera"></a>
-<a href="https://taipeando.vercel.app"><img src="assets/project-taipeando.svg" width="49%" alt="Taipeando"></a>
-<a href="https://github.com/tuerre/SyntBot"><img src="assets/project-syntbot.svg" width="49%" alt="SyntBot"></a>
-<a href="https://github.com/tuerre/focus-mode-extension"><img src="assets/project-focusmode.svg" width="49%" alt="Focus Mode"></a>
+<a href="https://github.com/tuerre/earshot-mcp"><img src="assets/project-earshot.svg" width="49%" alt="Earshot MCP"></a>
 
 <img src="assets/achievements.svg" width="100%" alt="Logros">
 
